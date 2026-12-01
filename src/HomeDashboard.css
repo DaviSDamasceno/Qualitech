@@ -1,0 +1,451 @@
+/* HomeDashboard.css - Página Inicial Introdutória QualiTech */
+
+.home-dashboard-v2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: reveal 0.35s ease both;
+  padding-bottom: 24px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   1. HERO BANNER & QUICK ACTIONS
+   ========================================= */
+.home-hero-v2 {
+  position: relative;
+  background: linear-gradient(135deg, #0e3352 0%, #175385 55%, #1d69a6 100%);
+  border-radius: 10px;
+  padding: 26px 30px;
+  color: #f8fafc;
+  overflow: hidden;
+  box-shadow: 0 4px 20px -2px rgba(18, 62, 99, 0.25);
+}
+
+.home-hero-v2::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 85% 20%, rgba(216, 235, 249, 0.15), transparent 40%),
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
+  pointer-events: none;
+}
+
+.home-hero-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.home-hero-greeting {
+  max-width: 680px;
+}
+
+.home-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  color: #bfdbfe;
+  margin-bottom: 6px;
+}
+
+.home-hero-title {
+  margin: 0 0 6px;
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.home-hero-subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.home-hero-subtitle strong {
+  color: #ffffff;
+}
+
+.home-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  font-size: 11px;
+  font-family: var(--mono);
+  color: #e2e8f0;
+  backdrop-filter: blur(4px);
+  white-space: nowrap;
+}
+
+.home-hero-badge i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 8px #4ade80;
+}
+
+.home-quick-actions-bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(14, 43, 69, 0.65);
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  flex-wrap: wrap;
+}
+
+.home-quick-actions-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.home-quick-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 11.5px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+.home-quick-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-1px);
+}
+
+.home-quick-btn-primary {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.45);
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   2. INTRO CARD & PILARES DA QUALIDADE
+   ========================================= */
+.qualitech-intro-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 24px 26px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.qualitech-intro-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.qualitech-intro-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #0f3b99;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.qualitech-intro-header .eyebrow {
+  color: #2875b7;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+}
+
+.qualitech-intro-header h2 {
+  margin: 0 0 6px;
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.qualitech-intro-header p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #475569;
+  max-width: 900px;
+}
+
+.qualitech-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.qualitech-pillar-item {
+  padding: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.qualitech-pillar-item:hover {
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+.qualitech-pillar-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+}
+
+.qualitech-pillar-icon.is-blue { background: #e0f2fe; color: #0284c7; }
+.qualitech-pillar-icon.is-teal { background: #ccfbf1; color: #0f766e; }
+.qualitech-pillar-icon.is-indigo { background: #e0e7ff; color: #4338ca; }
+.qualitech-pillar-icon.is-emerald { background: #dcfce7; color: #15803d; }
+
+.qualitech-pillar-copy strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.qualitech-pillar-copy p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #64748b;
+}
+
+/* =========================================
+   3. STATUS DA FUNDAÇÃO & CONTA
+   ========================================= */
+.qualitech-foundation-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.qualitech-status-panel,
+.qualitech-account-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+}
+
+.home-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.home-panel-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.home-panel-title-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: #eef6fc;
+  color: #1765a3;
+  border-radius: 7px;
+}
+
+.home-panel-title-wrap h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.home-panel-title-wrap small {
+  display: block;
+  font-size: 10px;
+  color: #64748b;
+  font-family: var(--mono);
+}
+
+.qualitech-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.qualitech-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid #f1f5f9;
+  border-radius: 8px;
+}
+
+.qualitech-check-icon {
+  color: #16a34a;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.qualitech-checklist strong {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 2px;
+}
+
+.qualitech-checklist span {
+  display: block;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #64748b;
+}
+
+.qualitech-session-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.qualitech-session-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid #f1f5f9;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.qualitech-session-row > span:first-child {
+  color: #64748b;
+}
+
+.qualitech-session-row strong {
+  color: #0f172a;
+  font-weight: 600;
+  text-align: right;
+  word-break: break-all;
+}
+
+.qualitech-role-pill {
+  padding: 3px 9px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.qualitech-account-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 6px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.qualitech-account-actions button {
+  flex: 1 1 auto;
+  min-height: 38px;
+  font-size: 12px;
+}
+
+@media (max-width: 1024px) {
+  .qualitech-pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .qualitech-foundation-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .home-hero-v2 {
+    padding: 18px 16px;
+  }
+  .home-hero-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .qualitech-intro-card,
+  .qualitech-status-panel,
+  .qualitech-account-panel {
+    padding: 16px;
+  }
+  .qualitech-intro-header {
+    flex-direction: column;
+  }
+  .qualitech-pillars-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
